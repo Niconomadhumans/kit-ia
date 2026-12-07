@@ -1,0 +1,12 @@
+{
+  "name": "nomad-humans",
+  "owner": { "name": "Nomad Humans" },
+  "metadata": { "description": "Kit de IA de las charlas de Nomad Humans en Tulum" },
+  "plugins": [
+    {
+      "name": "kit-ia",
+      "source": "./",
+      "description": "11 skills y 2 ayudantes para trabajar mejor con Claude: ahorrar tokens, transcribir con Whisper, tu voz, responder clientes, seguridad, publicar barato y más."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "kit-ia",
+  "version": "1.0.0",
+  "description": "11 skills y 2 ayudantes para trabajar mejor con Claude: ahorrar tokens, transcribir con Whisper, tu voz, responder clientes, seguridad, publicar barato y más.",
+  "author": { "name": "Nomad Humans", "url": "https://nomadhumans.com" },
+  "homepage": "https://github.com/Niconomadhumans/kit-ia",
+  "license": "MIT"
+}
