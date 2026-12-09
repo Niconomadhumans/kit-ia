@@ -20,6 +20,9 @@ después lo hace un modelo más barato.
 
 - Esta sesión tiene que estar en **Opus** (`/model` → Opus). Si está en Sonnet, avisá una vez y seguí:
   el reparto también ahorra, aunque menos.
+- **Un escalón más arriba: Fable.** Si la sesión está en Fable, Fable hace todo lo que acá dice «Opus»
+  (entender, decidir, revisar) y los ayudantes siguen siendo los mismos. Es más caro: sirve para lo que
+  Opus no resuelve.
 - Los dos ayudantes vienen con este kit: **`explorador`** (Haiku) y **`ejecutor`** (Sonnet). Si no
   aparecen entre los agentes disponibles, usá la herramienta de subagentes con `model: "haiku"` o
   `model: "sonnet"` y el mismo pedido.
