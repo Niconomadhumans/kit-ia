@@ -6,7 +6,7 @@
     {
       "name": "kit-ia",
       "source": "./",
-      "description": "11 skills y 2 ayudantes para trabajar mejor con Claude: ahorrar tokens, transcribir con Whisper, tu voz, responder clientes, seguridad, publicar barato y más."
+      "description": "12 skills y 2 ayudantes para trabajar mejor con Claude: ahorrar tokens, transcribir con Whisper, editar video con FFmpeg, tu voz, responder clientes, seguridad, publicar barato y más."
     }
   ]
 }

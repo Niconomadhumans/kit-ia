@@ -1,6 +1,6 @@
 # Kit de IA · Nomad Humans
 
-11 skills y 2 ayudantes para trabajar mejor con Claude. Son los mismos que usamos todos los días en
+12 skills y 2 ayudantes para trabajar mejor con Claude. Son los mismos que usamos todos los días en
 [Nomad Humans](https://nomadhumans.com), adaptados para cualquier negocio. Los regalamos en la charla
 «La caja de herramientas» (Tulum, diciembre de 2026).
 
@@ -43,6 +43,7 @@ Con el plugin, los skills aparecen como `/kit-ia:nombre`. Para actualizar:
 |---|---|---|
 | `ahorrar-tokens` | Opus piensa y revisa; Haiku busca y lee; Sonnet ejecuta. Gastás menos sin perder calidad | Claude Code |
 | `transcribir` | Audios y videos a texto (o subtítulos) gratis y en tu compu, con Whisper | Claude Code |
+| `editar-video` | Cortar, unir, pasar a vertical, comprimir, sacar fotos, logo y subtítulos, con FFmpeg | Claude Code |
 | `mi-voz` | Arma tu guía de voz con textos tuyos y después escribe como vos | Code y web |
 | `responder-clientes` | Respuestas cálidas que desactivan quejas sin admitir lo que te expone | Code y web |
 | `borrador-primero` | Con Gmail, Calendar y compañía: prepara todo y nada sale sin tu «dale» | Code y web |
